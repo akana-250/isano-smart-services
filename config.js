@@ -1,6 +1,6 @@
-/* ISANO SMART SERVICES. Shyiramo Project URL na publishable key bya Supabase. */
-const SUPABASE_URL = "";
-const SUPABASE_KEY = "";
+/* ISANO SMART SERVICES. Aya makuru ya Supabase ni aya rusange (publishable). */
+const SUPABASE_URL = "https://kizwkadpbfhukdncnssw.supabase.co";
+const SUPABASE_KEY = "sb_publishable_iONGyy3GnR782461g6QMTQ_Gg8H2gOK";
 const db = SUPABASE_URL && window.supabase ? window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY) : null;
 
 const I = name => ({ name, text: "", price: "", image: "" });
