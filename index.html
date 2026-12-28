@@ -1,181 +1,142 @@
 <!DOCTYPE html>
-<html lang="rw">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ISANO SMART SERVICES · Papeteri, printing na serivisi za Irembo mu Rwanda</title>
-<meta name="description" content="ISANO SMART SERVICES: ibikoresho bya papeteri, printing, photocopy, scanning, passport photos no gufasha gusaba serivisi kuri Irembo, RRA na RURA.">
-<meta property="og:title" content="ISANO SMART SERVICES">
-<meta property="og:description" content="Papeteri, printing na serivisi z'ikoranabuhanga ahantu hamwe.">
+<title>ISANO SMART SERVICES | Stationery, Printing &amp; Digital Services</title>
+<meta name="description" content="Stationery, printing, photocopy, scanning and help with online services. Send your order or request to ISANO SMART SERVICES.">
 <style>
 :root{--bg:#fff;--text:#14213d;--header:#0b2545;--btn:#0f9d58;--btnText:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
-[hidden]{display:none!important}
-body{background:var(--bg);color:var(--text);font:15px/1.55 Arial,sans-serif;overflow-wrap:anywhere;padding-bottom:80px}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:15px/1.55 system-ui,Arial,sans-serif;overflow-wrap:anywhere;padding-bottom:80px}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
-header{position:sticky;top:0;z-index:5;background:var(--header);color:#fff;border-bottom:3px solid var(--btn)}
-header .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:6px 24px;padding-top:12px}
-.brand{font-weight:bold;font-size:19px;letter-spacing:.5px}.brand img{height:52px;display:block}
-nav{display:flex;gap:18px;margin-left:auto;overflow-x:auto;white-space:nowrap;max-width:100%}
-nav a{padding:9px 0;font-weight:bold;font-size:13px;border-bottom:3px solid transparent}nav a.on{border-color:var(--btn)}
-.hero{background:var(--header);color:#fff;text-align:center;padding:56px 18px}
-h1{font-size:clamp(26px,6vw,42px);line-height:1.2}h2{font-size:22px;margin:34px 0 4px;text-align:center}
-.lead{text-align:center;opacity:.8;margin-top:10px}
-.btn{display:inline-block;background:var(--btn);color:var(--btnText);border:0;border-radius:8px;padding:10px 18px;font:bold 14px Arial,sans-serif;cursor:pointer}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:20px}
-.card{border:1px solid #8884;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-align:center}
-.card>img{width:100%;aspect-ratio:1;object-fit:contain;background:#f5f6f8}
-.card div{padding:12px;display:flex;flex-direction:column;gap:8px;align-items:center;flex:1}
-.card h3{font-size:15px}.card .btn{margin-top:auto}.icon{font-size:40px}.price{font-weight:bold;color:var(--btn)}
-input,textarea{width:100%;padding:11px;border:1px solid #bbb;border-radius:8px;font:inherit;margin-top:10px}
-#search{display:block;max-width:420px;margin:18px auto 0}
-dialog{margin:auto;border:0;border-radius:14px;padding:20px;width:min(440px,94vw);max-height:92vh;color:#14213d;background:#fff}
-dialog::backdrop{background:#0008}
-.row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #eee}
-.row button{width:30px;height:30px;border:1px solid #bbb;background:#fff;border-radius:6px;cursor:pointer}
-.note{font-size:12px;color:#8a4b00;margin-top:8px}
-#cartButton{position:fixed;left:14px;bottom:14px;z-index:6}#whats{position:fixed;right:14px;bottom:14px;z-index:6}
-footer{background:var(--header);color:#fff;text-align:center;padding:32px 18px;margin-top:46px;border-top:3px solid var(--btn)}
-footer p{margin-top:6px}footer small{display:block;max-width:560px;margin:16px auto 0;opacity:.7}
-@media(max-width:600px){nav{margin-left:0;width:100%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+header{position:sticky;top:0;z-index:5;background:var(--header);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding-top:12px;padding-bottom:12px}
+.brand{font-weight:800;font-size:18px}.brand img{height:46px;display:block}
+nav{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;font-size:14px}
+.hero{background:var(--header);color:#fff;padding:52px 0 40px}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.15;max-width:700px}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:32px}
+.door{background:#fff;color:#14213d;border-radius:12px;padding:20px;border-bottom:5px solid var(--btn)}
+.door b{display:block;font-size:19px}
+section{padding-top:56px;scroll-margin-top:90px}
+h2{font-size:28px}
+h3{margin:28px 0 10px;font-size:14px;text-transform:uppercase;border-bottom:2px solid var(--btn);padding-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.item{border:1px solid #8884;border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.item img{width:100%;aspect-ratio:4/3;object-fit:contain;border-radius:8px;background:#fff}
+.item button{margin-top:auto}
+button,.btn{background:var(--btn);color:var(--btnText);border:0;border-radius:8px;padding:10px 16px;font:600 14px system-ui,Arial,sans-serif;cursor:pointer;display:inline-block}
+input,textarea{width:100%;padding:11px;border:1px solid #bbb;border-radius:8px;font:inherit;margin-top:4px}
+label{display:block;font-weight:600;font-size:13px;margin-top:12px}
+dialog{margin:auto;width:min(440px,94vw);border:0;border-radius:14px;padding:22px}
+dialog::backdrop{background:#0009}
+#picked{white-space:pre-line;margin-top:8px}
+#cart{position:fixed;right:16px;bottom:16px;z-index:6;box-shadow:0 5px 16px #0005}
+#cart[hidden]{display:none}
+footer{background:var(--header);color:#fff;margin-top:64px;padding:36px 0;text-align:center}
+footer p{margin-top:8px}footer small{display:block;margin-top:18px;opacity:.75}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="./" id="brand">ISANO SMART SERVICES</a><nav id="menu"></nav></div></header>
-<main id="main"><div class="hero"><h1>ISANO SMART SERVICES</h1><p>Papeteri, printing, photocopy, scanning na serivisi za Irembo, RRA na RURA.</p></div></main>
-<footer id="footer"></footer>
-<button class="btn" id="cartButton" hidden></button>
-<a class="btn" id="whats" target="_blank" rel="noopener" hidden>WhatsApp</a>
-<dialog id="box"></dialog>
+<header><div class="wrap"><a class="brand" href="#" id="brand">ISANO SMART SERVICES</a><nav id="menu"></nav></div></header>
+<div class="hero"><div class="wrap"><h1 id="slogan">Stationery, printing and digital services in one place.</h1><div class="doors" id="doors"></div></div></div>
+<main class="wrap" id="main"></main>
+<footer><div class="wrap" id="foot"></div></footer>
+<button id="cart" type="button" hidden></button>
+<dialog id="box">
+  <form id="form">
+    <h2 id="heading"></h2><p id="picked"></p>
+    <label>Your name<input id="name" required maxlength="80" autocomplete="name"></label>
+    <label>Phone<input id="phone" type="tel" required minlength="10" maxlength="20" autocomplete="tel"></label>
+    <label>Note (optional)<textarea id="note" maxlength="500" rows="3"></textarea></label>
+    <p><small>Never write your ID number, PIN or password here.</small></p>
+    <p id="status" role="status"></p>
+    <button id="send">Send</button> <button type="button" id="close">Close</button>
+  </form>
+</dialog>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="config.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const cart = new Map();
-let site;
-const wa = text => "https://wa.me/" + site.whatsapp.replace(/\D/g, "") + "?text=" + encodeURIComponent(text);
-const link = (text, href, cls) => { const a = el("a", cls, text); a.href = href; return a; };
-const button = (text, run, cls) => { const b = el("button", cls === undefined ? "btn" : cls, text); b.type = "button"; b.onclick = run; return b; };
-const cats = g => g.categories.filter(c => !c.hidden);
+let kind = "order", details = "";
 
-// One form for both an order and a service request.
-function ask(kind, details) {
-  const d = $("box"), form = el("form"), status = el("p", "note");
-  const name = el("input"), phone = el("input"), note = el("textarea"), send = el("button", "btn", "Ohereza");
-  name.placeholder = "Amazina yawe"; name.required = true; name.maxLength = 80;
-  phone.placeholder = "Telefone"; phone.type = "tel"; phone.required = true; phone.minLength = 10; phone.maxLength = 20;
-  note.placeholder = "Ibindi (si ngombwa)"; note.rows = 3; note.maxLength = 500;
-  form.append(el("h3", "", kind === "order" ? "Ohereza komande" : "Saba serivisi"), el("p", "", details), name, phone, note,
-    el("p", "note", "Ntushyiremo nimero y'indangamuntu, PIN cyangwa password."), send, " ", button("Funga", () => d.close()), status);
-  form.onsubmit = async e => {
-    e.preventDefault(); send.disabled = true; status.textContent = "Birimo koherezwa...";
-    const row = { kind, details, name: name.value.trim(), phone: phone.value.trim(), note: note.value.trim() };
-    const saved = db && !(await db.from("requests").insert(row)).error;
-    status.textContent = saved ? "✅ Twabyakiriye. Turakuvugisha vuba." : "Ntibyoherejwe hano.";
-    if (saved && kind === "order") { cart.clear(); count(); }
-    if (site.whatsapp) {
-      const a = link(saved ? "Ohereza no kuri WhatsApp" : "Ohereza kuri WhatsApp", wa([details, row.name, row.phone, row.note].filter(Boolean).join("\n")), "btn");
-      a.target = "_blank"; a.rel = "noopener"; status.append(el("br"), a);
-    }
-    if (!saved) send.disabled = false;
-  };
-  d.replaceChildren(form); if (!d.open) d.showModal();
-}
-
-function count() {
-  const n = [...cart.values()].reduce((s, x) => s + x.n, 0);
-  $("cartButton").hidden = !n; $("cartButton").textContent = "🛒 Komande (" + n + ")";
+function ask(type, title, text) {
+  kind = type; details = text;
+  $("heading").textContent = title; $("picked").textContent = text;
+  $("status").textContent = ""; $("send").disabled = false;
+  $("box").showModal();
 }
 function showCart() {
-  const d = $("box"), list = el("div");
-  let total = 0, unpriced = false;
-  cart.forEach((x, key) => {
-    if (x.it.price) total += Number(x.it.price) * x.n; else unpriced = true;
-    const row = el("div", "row"), tools = el("span");
-    const change = step => { x.n += step; if (x.n < 1) cart.delete(key); count(); cart.size ? showCart() : d.close(); };
-    tools.append(button("−", () => change(-1), ""), " " + x.n + " ", button("+", () => change(1), ""));
-    row.append(el("span", "", x.it.name), tools); list.append(row);
-  });
-  const sum = total ? "Igiteranyo: " + money(total) + (unpriced ? " + ibidafite igiciro" : "") : "Igiciro turakibabwira";
-  const lines = [...cart.values()].map(x => x.n + " x " + x.it.name).join(", ") + ". " + sum;
-  d.replaceChildren(el("h3", "", "Komande yawe"), list, el("p", "price", sum), button("Komeza", () => ask("order", lines)), " ", button("Funga", () => d.close()));
-  if (!d.open) d.showModal();
+  const count = [...cart.values()].reduce((a, b) => a + b, 0);
+  $("cart").hidden = !count; $("cart").textContent = "🛒 Send order (" + count + ")";
 }
-
-function itemCard(g, it) {
-  const c = el("article", "card"), body = el("div");
+function itemCard(group, it) {
+  const c = el("article", "item");
   if (isUrl(it.image)) { const i = el("img"); i.src = it.image; i.alt = it.name; i.loading = "lazy"; c.append(i); }
-  body.append(el("h3", "", it.name));
-  if (it.text) body.append(el("p", "", it.text));
-  if (it.price) body.append(el("span", "price", money(it.price)));
-  if (g.type === "shop") {
-    const b = button("Shyira muri komande", () => {
-      const key = it.name, x = cart.get(key) || { it, n: 0 }; x.n++; cart.set(key, x); count();
-      b.textContent = "✓ Byongewemo"; setTimeout(() => b.textContent = "Shyira muri komande", 1200);
-    });
-    body.append(b);
-  } else body.append(button("Saba", () => ask("service", it.name)));
-  c.append(body);
+  c.append(el("strong", "", it.name));
+  if (it.text) c.append(el("p", "", it.text));
+  if (it.price) c.append(el("p", "", money(it.price)));
+  const shop = group.type === "shop", b = el("button", "", shop ? "Add to order" : "Request");
+  b.type = "button";
+  b.onclick = () => {
+    if (!shop) return ask("service", "Request a service", it.name);
+    cart.set(it.name, (cart.get(it.name) || 0) + 1);
+    b.textContent = "Added (" + cart.get(it.name) + ")"; showCart();
+  };
+  c.append(b);
   return c;
 }
-
-function groupPage(g, main) {
-  const head = el("div", "hero"), box = el("div", "wrap"), results = el("div"), search = el("input");
-  head.append(el("h1", "", g.title), el("p", "", g.text));
-  search.id = "search"; search.type = "search"; search.placeholder = "Shakisha...";
-  const fill = () => {
-    const q = search.value.trim().toLowerCase();
-    results.replaceChildren();
-    cats(g).forEach(c => {
-      const items = c.items.filter(it => (c.name + " " + it.name).toLowerCase().includes(q));
-      if (!items.length) return;
-      const grid = el("div", "grid"); grid.append(...items.map(it => itemCard(g, it)));
-      results.append(el("h2", "", c.name), grid);
+function render(site) {
+  paint(site.theme || {});
+  if (isUrl(site.logo)) { const i = el("img"); i.src = site.logo; i.alt = site.name; $("brand").replaceChildren(i); }
+  else $("brand").textContent = site.name;
+  $("slogan").textContent = site.slogan;
+  const nav = [], doors = [], sections = [];
+  site.groups.forEach(g => {
+    const link = el("a", "", g.title); link.href = "#" + g.id; nav.push(link);
+    const door = el("a", "door"); door.href = "#" + g.id;
+    door.append(el("b", "", g.icon + " " + g.title), el("span", "", g.text)); doors.push(door);
+    const s = el("section"); s.id = g.id;
+    s.append(el("h2", "", g.title), el("p", "", g.text));
+    g.categories.filter(c => !c.hidden && c.items.length).forEach(c => {
+      const grid = el("div", "grid"); grid.append(...c.items.map(it => itemCard(g, it)));
+      s.append(el("h3", "", c.name), grid);
     });
-    if (!results.children.length) results.append(el("p", "lead", "Nta kintu kibonetse."));
-  };
-  search.oninput = fill; fill();
-  box.append(search, results); main.append(head, box);
-}
+    sections.push(s);
+  });
+  const contact = el("a", "", "Contact"); contact.href = "#foot"; nav.push(contact);
+  $("menu").replaceChildren(...nav); $("doors").replaceChildren(...doors); $("main").replaceChildren(...sections);
 
-function render() {
-  paint(site.theme);
-  $("brand").textContent = isUrl(site.logo) ? "" : site.name;
-  if (isUrl(site.logo)) { const i = el("img"); i.src = site.logo; i.alt = site.name; $("brand").append(i); }
-  const g = site.groups.find(x => x.id === new URLSearchParams(location.search).get("p"));
-  $("menu").replaceChildren(...[["Ahabanza", "./", !g], ...site.groups.map(x => [x.title, "?p=" + x.id, x === g])]
-    .map(([t, h, on]) => { const a = link(t, h); if (on) a.className = "on"; return a; }), link("Twandikire", "#footer"));
-  const main = $("main"); main.replaceChildren();
-  if (g) groupPage(g, main);
-  else {
-    const hero = el("div", "hero"), box = el("div", "wrap"), grid = el("div", "grid");
-    hero.append(el("h1", "", site.name), el("p", "", site.slogan));
-    site.groups.forEach(x => {
-      const c = el("article", "card"), body = el("div");
-      if (isUrl(x.image)) { const i = el("img"); i.src = x.image; i.alt = x.title; c.append(i); }
-      body.append(el("span", "icon", x.icon), el("h3", "", x.title), el("p", "", x.text), link("Fungura", "?p=" + x.id, "btn"));
-      c.append(body); grid.append(c);
-    });
-    box.append(el("h2", "", "Ni iki twagufasha?"), grid); main.append(hero, box);
+  const foot = [el("h2", "", site.name)];
+  [site.phones, site.email, site.address, site.hours].filter(Boolean).forEach(t => foot.push(el("p", "", t)));
+  const number = (site.whatsapp || "").replace(/\D/g, "");
+  if (number) {
+    const a = el("a", "btn", "Chat on WhatsApp"); a.href = "https://wa.me/" + number; a.target = "_blank"; a.rel = "noopener";
+    const p = el("p"); p.append(a); foot.push(p);
   }
-  document.title = g ? g.title + " · " + site.name : site.name + " · Papeteri, printing na serivisi";
-  const lines = [site.phones, site.address && "📍 " + site.address, site.hours && "🕒 " + site.hours].filter(Boolean).map(t => el("p", "", t));
-  const mail = el("p"); if (site.email) mail.append(link(site.email, "mailto:" + site.email));
-  const admin = el("p"); admin.append(link("Admin", "admin.html"));
-  $("footer").replaceChildren(el("h3", "", site.name), ...lines, mail, admin,
-    el("small", "", "Turi ikigo cyigenga gifasha abantu gusaba serivisi. Ntabwo turi urwego rwa Leta cyangwa banki."));
-  $("whats").hidden = !site.whatsapp; if (site.whatsapp) $("whats").href = wa("Muraho " + site.name);
+  foot.push(el("small", "", "We are an independent business that helps customers use online services. We are not a government office or a bank."));
+  $("foot").replaceChildren(...foot);
 }
-$("cartButton").onclick = showCart;
-const go = () => { render(); scrollTo(0, 0); };
-addEventListener("popstate", () => site && render());
-document.addEventListener("click", e => {
-  const a = e.target.closest("a"), href = a && a.getAttribute("href");
-  if (!site || !href || !(href === "./" || href.startsWith("?"))) return;
-  e.preventDefault(); history.pushState(null, "", href); go();
-});
-loadContent().then(({ data }) => { site = data; render(); });
+
+$("cart").onclick = () => ask("order", "Your order", [...cart].map(([n, q]) => q + " × " + n).join("\n"));
+$("close").onclick = () => $("box").close();
+$("form").onsubmit = async e => {
+  e.preventDefault();
+  if (!db) return $("status").textContent = "No connection. Please try again.";
+  $("send").disabled = true; $("status").textContent = "Sending...";
+  const { error } = await db.from("requests").insert({ kind, name: $("name").value.trim(), phone: $("phone").value.trim(), details: details.slice(0, 2000), note: $("note").value.trim() });
+  $("send").disabled = !error;
+  $("status").textContent = error ? "Not sent. Please check your phone number and try again." : "✅ Received. We will call you soon.";
+  if (!error && kind === "order") { cart.clear(); showCart(); render(current); }
+};
+
+let current = DEFAULTS;
+render(current);
+loadContent().then(({ data }) => { current = data; render(current); });
 </script>
 </body>
 </html>
